@@ -1,0 +1,91 @@
+{
+  "nome": "Green Hill Velocity - Edição Completa V2",
+  "colunas": 150,
+  "linhas": 20,
+  "tamanho_tile": 32,
+  "posicao_inicial": [96, 512],
+  "checkpoints": [
+    [1664, 512],
+    [3200, 512]
+  ],
+  "portal_vitoria": [4590, 448],
+  "aneis": [
+    [220, 480], [256, 480], [292, 480], [328, 480], [364, 480],
+    [544, 428], [580, 404], [616, 392], [652, 404], [688, 428],
+    [940, 480], [976, 480], [1012, 480],
+    [1180, 320], [1216, 300], [1252, 290], [1288, 300], [1324, 320],
+    [1520, 400], [1556, 384], [1592, 384],
+    [1940, 420], [1980, 392], [2020, 368], [2060, 368], [2100, 392],
+    [2320, 300], [2360, 280], [2400, 280], [2440, 300],
+    [2680, 480], [2720, 480], [2760, 480], [2800, 480],
+    [2980, 320], [3020, 320], [3060, 320], [3100, 320],
+    [3420, 440], [3460, 412], [3500, 396], [3540, 412], [3580, 440],
+    [3900, 460], [3940, 430], [3980, 415], [4020, 430], [4060, 460],
+    [4380, 480], [4420, 480], [4460, 480]
+  ],
+  "molas": [
+    {"x": 860, "y": 512, "forca": -740.0},
+    {"x": 1820, "y": 512, "forca": -780.0},
+    {"x": 2860, "y": 512, "forca": -750.0},
+    {"x": 3740, "y": 512, "forca": -720.0}
+  ],
+  "espinhos": [
+    {"x": 1120, "y": 512, "angulo": 0.0},
+    {"x": 1152, "y": 512, "angulo": 0.0},
+    {"x": 2260, "y": 512, "angulo": 0.0},
+    {"x": 2292, "y": 512, "angulo": 0.0},
+    {"x": 3340, "y": 512, "angulo": 0.0}
+  ],
+  "plataformas_moveis": [
+    {"x1": 1150, "y1": 376, "x2": 1390, "y2": 376, "velocidade": 70.0},
+    {"x1": 2300, "y1": 344, "x2": 2560, "y2": 344, "velocidade": 80.0},
+    {"x1": 3560, "y1": 360, "x2": 3720, "y2": 360, "velocidade": 65.0}
+  ],
+  "inimigos_terrestres": [
+    {"x": 760, "y": 512, "limite_esq": 700, "limite_dir": 830, "velocidade": 55.0},
+    {"x": 1740, "y": 512, "limite_esq": 1680, "limite_dir": 1800, "velocidade": 65.0},
+    {"x": 2740, "y": 512, "limite_esq": 2650, "limite_dir": 2830, "velocidade": 70.0}
+  ],
+  "inimigos_voadores": [
+    {"x": 1000, "y": 380, "limite_esq": 910, "limite_dir": 1090, "velocidade": 70.0},
+    {"x": 2120, "y": 300, "limite_esq": 2000, "limite_dir": 2240, "velocidade": 75.0},
+    {"x": 3040, "y": 270, "limite_esq": 2920, "limite_dir": 3180, "velocidade": 80.0}
+  ],
+  "escortes_eggmobile": [
+    {"x": 2500, "y": 420, "limite_esq": 2360, "limite_dir": 2640, "velocidade": 85.0}
+  ],
+  "chefe": {
+    "x": 4120,
+    "y": 400,
+    "limite_esq": 3860,
+    "limite_dir": 4360,
+    "velocidade": 115.0,
+    "vida": 3
+  },
+  "decoracoes": [
+    {"tipo": "arvore_grande", "x": 140, "y": 512},
+    {"tipo": "flor", "x": 210, "y": 512},
+    {"tipo": "arbusto", "x": 280, "y": 512},
+    {"tipo": "arvore_media", "x": 410, "y": 512},
+    {"tipo": "cogumelo_peq", "x": 460, "y": 512},
+    {"tipo": "flor", "x": 600, "y": 480},
+    {"tipo": "arbusto", "x": 760, "y": 512},
+    {"tipo": "arvore_grande", "x": 960, "y": 512},
+    {"tipo": "cogumelo_grd", "x": 1040, "y": 512},
+    {"tipo": "arvore_media", "x": 1590, "y": 448},
+    {"tipo": "flor", "x": 1620, "y": 448},
+    {"tipo": "arvore_grande", "x": 1780, "y": 512},
+    {"tipo": "arbusto", "x": 2140, "y": 512},
+    {"tipo": "arvore_media", "x": 2480, "y": 512},
+    {"tipo": "cogumelo_grd", "x": 2560, "y": 512},
+    {"tipo": "flor", "x": 2620, "y": 512},
+    {"tipo": "arvore_grande", "x": 2920, "y": 512},
+    {"tipo": "arbusto", "x": 3100, "y": 352},
+    {"tipo": "flor", "x": 3150, "y": 352},
+    {"tipo": "arvore_media", "x": 3260, "y": 512},
+    {"tipo": "arvore_grande", "x": 3660, "y": 512},
+    {"tipo": "cogumelo_peq", "x": 3820, "y": 512},
+    {"tipo": "arvore_grande", "x": 4440, "y": 512},
+    {"tipo": "flor", "x": 4510, "y": 512}
+  ]
+}

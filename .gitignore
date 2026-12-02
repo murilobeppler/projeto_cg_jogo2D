@@ -59,3 +59,6 @@ Desktop.ini
 *.rar
 *.tar.gz
 assets/reference_sega/
+
+# Documentação local exclusiva da V1
+docs/documentacao_v1.md
